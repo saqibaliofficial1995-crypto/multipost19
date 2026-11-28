@@ -224,6 +224,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T12:22:49.645844+00:00"
+    },
+    "1LiMdSn-0pt8a8SWM7SVTutfchMx5QsdE": {
+      "name": "SimplSnacks-Woman-Bacon-Wrapped-Dates-Reel-20sec.mp4",
+      "yt_id": "FwX__o_LWWs",
+      "yt_url": "https://youtu.be/FwX__o_LWWs",
+      "title": "The easiest 5-minute snack you need to try #Shorts",
+      "topic": "Bacon date appetizer",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#food",
+        "#cooking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T22:14:55.711618+00:00"
     }
   },
   "history": [
@@ -346,6 +361,14 @@
       "topic": "Mac and cheese",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T12:22:49.645844+00:00"
+    },
+    {
+      "drive_id": "1LiMdSn-0pt8a8SWM7SVTutfchMx5QsdE",
+      "yt_id": "FwX__o_LWWs",
+      "title": "The easiest 5-minute snack you need to try #Shorts",
+      "topic": "Bacon date appetizer",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T22:14:55.711618+00:00"
     }
   ]
 }
