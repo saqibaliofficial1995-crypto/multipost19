@@ -239,6 +239,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T22:14:55.711618+00:00"
+    },
+    "1DJeCTqVS_9NmBlDnk8SZ6LeDZlumqxdG": {
+      "name": "SimplSnacks-Woman-Brown-Butter-Sugar-Cookies-Reel-20sec.mp4",
+      "yt_id": "Dwt_QTexops",
+      "yt_url": "https://youtu.be/Dwt_QTexops",
+      "title": "The secret to the perfect cookie is here #Shorts",
+      "topic": "homemade cookie baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-29T12:36:25.978350+00:00"
     }
   },
   "history": [
@@ -369,6 +384,14 @@
       "topic": "Bacon date appetizer",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T22:14:55.711618+00:00"
+    },
+    {
+      "drive_id": "1DJeCTqVS_9NmBlDnk8SZ6LeDZlumqxdG",
+      "yt_id": "Dwt_QTexops",
+      "title": "The secret to the perfect cookie is here #Shorts",
+      "topic": "homemade cookie baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-29T12:36:25.978350+00:00"
     }
   ]
 }
