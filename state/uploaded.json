@@ -254,6 +254,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-29T12:36:25.978350+00:00"
+    },
+    "1BksNy1CoYybDETCNQOZvpr_mSBHZqdEf": {
+      "name": "SimplSnacks-Woman-Turkey-Cranberry-Sliders-Reel-20sec.mp4",
+      "yt_id": "rXBADcc1ZHo",
+      "yt_url": "https://youtu.be/rXBADcc1ZHo",
+      "title": "The secret to the perfect berry pull-apart... #Shorts",
+      "topic": "homemade berry dessert",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#dessert"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-29T22:18:10.506603+00:00"
     }
   },
   "history": [
@@ -392,6 +407,14 @@
       "topic": "homemade cookie baking",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-29T12:36:25.978350+00:00"
+    },
+    {
+      "drive_id": "1BksNy1CoYybDETCNQOZvpr_mSBHZqdEf",
+      "yt_id": "rXBADcc1ZHo",
+      "title": "The secret to the perfect berry pull-apart... #Shorts",
+      "topic": "homemade berry dessert",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-29T22:18:10.506603+00:00"
     }
   ]
 }
