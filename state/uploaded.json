@@ -269,6 +269,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-29T22:18:10.506603+00:00"
+    },
+    "1fc_n7GZXZyVZ4ul70FormcdoUWHnqGft": {
+      "name": "SimplSnacks-Woman-Chocolate-Dipped-Clementines-Reel-20sec.mp4",
+      "yt_id": "v3xnsjNRfeE",
+      "yt_url": "https://youtu.be/v3xnsjNRfeE",
+      "title": "The easiest 5-minute chocolate treat! #Shorts",
+      "topic": "chocolate orange dessert",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#chocolate",
+        "#easyrecipe"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-30T14:28:39.881618+00:00"
     }
   },
   "history": [
@@ -415,6 +430,14 @@
       "topic": "homemade berry dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-29T22:18:10.506603+00:00"
+    },
+    {
+      "drive_id": "1fc_n7GZXZyVZ4ul70FormcdoUWHnqGft",
+      "yt_id": "v3xnsjNRfeE",
+      "title": "The easiest 5-minute chocolate treat! #Shorts",
+      "topic": "chocolate orange dessert",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-30T14:28:39.881618+00:00"
     }
   ]
 }
