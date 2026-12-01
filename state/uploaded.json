@@ -284,6 +284,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-30T14:28:39.881618+00:00"
+    },
+    "1CG5aCkbMjOKEwdjTDzQtkQIgUCXYVnPE": {
+      "name": "SimplSnacks-Woman-Famous-Christmas-Potatoes-Reel-20sec.mp4",
+      "yt_id": "77DwzLdFCHQ",
+      "yt_url": "https://youtu.be/77DwzLdFCHQ",
+      "title": "The ultimate comfort food hack you need to try #Shorts",
+      "topic": "Potato gratin recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cooking",
+        "#foodie"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-01T06:08:33.254404+00:00"
     }
   },
   "history": [
@@ -438,6 +453,14 @@
       "topic": "chocolate orange dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-30T14:28:39.881618+00:00"
+    },
+    {
+      "drive_id": "1CG5aCkbMjOKEwdjTDzQtkQIgUCXYVnPE",
+      "yt_id": "77DwzLdFCHQ",
+      "title": "The ultimate comfort food hack you need to try #Shorts",
+      "topic": "Potato gratin recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-01T06:08:33.254404+00:00"
     }
   ]
 }
