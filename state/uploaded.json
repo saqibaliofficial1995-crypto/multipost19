@@ -314,6 +314,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-02T07:17:55.373306+00:00"
+    },
+    "1Yv3s0ISaC9qp-XnF36xKgO9_iJ1nMQtf": {
+      "name": "SimplSnacks-Woman-Bacon-Pineapple-Bites-Reel-20sec.mp4",
+      "yt_id": "yHTCGSMQW7g",
+      "yt_url": "https://youtu.be/yHTCGSMQW7g",
+      "title": "The secret to the perfect sweet and salty bite #Shorts",
+      "topic": "Bacon-wrapped pineapple appetizer",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#cooking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-03T12:03:41.017356+00:00"
     }
   },
   "history": [
@@ -484,6 +499,14 @@
       "topic": "Christmas food craft",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-02T07:17:55.373306+00:00"
+    },
+    {
+      "drive_id": "1Yv3s0ISaC9qp-XnF36xKgO9_iJ1nMQtf",
+      "yt_id": "yHTCGSMQW7g",
+      "title": "The secret to the perfect sweet and salty bite #Shorts",
+      "topic": "Bacon-wrapped pineapple appetizer",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-03T12:03:41.017356+00:00"
     }
   ]
 }
