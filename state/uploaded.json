@@ -344,6 +344,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T08:47:11.430520+00:00"
+    },
+    "1wVNWzfigEzSLTc_T4WdqoWzOJhxE4pux": {
+      "name": "SimplSnacks-Woman-Florentine-Lace-Cookies-Reel-20sec.mp4",
+      "yt_id": "ngX2TuYB6oE",
+      "yt_url": "https://youtu.be/ngX2TuYB6oE",
+      "title": "The secret to the perfect honey cookie! #Shorts",
+      "topic": "homemade baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T18:22:43.862260+00:00"
     }
   },
   "history": [
@@ -530,6 +545,14 @@
       "topic": "cake assembly",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T08:47:11.430520+00:00"
+    },
+    {
+      "drive_id": "1wVNWzfigEzSLTc_T4WdqoWzOJhxE4pux",
+      "yt_id": "ngX2TuYB6oE",
+      "title": "The secret to the perfect honey cookie! #Shorts",
+      "topic": "homemade baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T18:22:43.862260+00:00"
     }
   ]
 }
