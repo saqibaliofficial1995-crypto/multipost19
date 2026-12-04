@@ -329,6 +329,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-03T12:03:41.017356+00:00"
+    },
+    "1VqlP15nTnXvc1qiUIqfpFEODiSkuiTn_": {
+      "name": "SimplSnacks-Woman-Christmas-Trifle-Reel-20sec.mp4",
+      "yt_id": "AgMN1Lj5b0w",
+      "yt_url": "https://youtu.be/AgMN1Lj5b0w",
+      "title": "The most satisfying cake assembly ever... #Shorts",
+      "topic": "cake assembly",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cake"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T08:47:11.430520+00:00"
     }
   },
   "history": [
@@ -507,6 +522,14 @@
       "topic": "Bacon-wrapped pineapple appetizer",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-03T12:03:41.017356+00:00"
+    },
+    {
+      "drive_id": "1VqlP15nTnXvc1qiUIqfpFEODiSkuiTn_",
+      "yt_id": "AgMN1Lj5b0w",
+      "title": "The most satisfying cake assembly ever... #Shorts",
+      "topic": "cake assembly",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T08:47:11.430520+00:00"
     }
   ]
 }
