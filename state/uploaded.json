@@ -359,6 +359,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T18:22:43.862260+00:00"
+    },
+    "1la6_Sgrk9cP0_s8uMohtWceIvss0QZww": {
+      "name": "SimplSnacks-Woman-French-Onion-Brie-Puffs-Reel-20sec.mp4",
+      "yt_id": "TyAJpNJZ0e4",
+      "yt_url": "https://youtu.be/TyAJpNJZ0e4",
+      "title": "The secret to the perfect jam tart... #Shorts",
+      "topic": "Pastry Baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#foodie"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T12:38:05.778771+00:00"
     }
   },
   "history": [
@@ -553,6 +568,14 @@
       "topic": "homemade baking",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T18:22:43.862260+00:00"
+    },
+    {
+      "drive_id": "1la6_Sgrk9cP0_s8uMohtWceIvss0QZww",
+      "yt_id": "TyAJpNJZ0e4",
+      "title": "The secret to the perfect jam tart... #Shorts",
+      "topic": "Pastry Baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T12:38:05.778771+00:00"
     }
   ]
 }
