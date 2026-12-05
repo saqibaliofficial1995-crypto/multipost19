@@ -374,6 +374,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T12:38:05.778771+00:00"
+    },
+    "1s86DqODpmvGLTZfdQMh1GmENPaA-ytq8": {
+      "name": "SimplSnacks-Woman-Cranberry-Brie-Bites-Reel-20sec.mp4",
+      "yt_id": "PqAxyK971VY",
+      "yt_url": "https://youtu.be/PqAxyK971VY",
+      "title": "The secret to the perfect pastry bite #Shorts",
+      "topic": "Pastry Baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#pastry"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T22:28:53.938761+00:00"
     }
   },
   "history": [
@@ -576,6 +591,14 @@
       "topic": "Pastry Baking",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T12:38:05.778771+00:00"
+    },
+    {
+      "drive_id": "1s86DqODpmvGLTZfdQMh1GmENPaA-ytq8",
+      "yt_id": "PqAxyK971VY",
+      "title": "The secret to the perfect pastry bite #Shorts",
+      "topic": "Pastry Baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T22:28:53.938761+00:00"
     }
   ]
 }
