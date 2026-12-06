@@ -1,0 +1,45 @@
+{
+  "channel_id": "UCsxfRhG_bTCNaBo-C1QYJ3A",
+  "channel_title": "Easy Bites Daily",
+  "start_date": "2026-11-29",
+  "end_date": "2026-12-06",
+  "metrics": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewDuration",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersGained",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersLost",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        9771,
+        1073,
+        16,
+        9,
+        2
+      ]
+    ]
+  }
+}
