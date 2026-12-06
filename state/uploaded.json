@@ -389,6 +389,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T22:28:53.938761+00:00"
+    },
+    "1UYs1VxiMcFZ4_b_gUB3_eTaSmxixJN63": {
+      "name": "SimplSnacks-Woman-Christmas-Crunch-Reel-20sec.mp4",
+      "yt_id": "P4MjxEJ-QJo",
+      "yt_url": "https://youtu.be/P4MjxEJ-QJo",
+      "title": "The ultimate holiday snack hack! #Shorts",
+      "topic": "Chocolate bark recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#snackhack"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-06T12:38:43.211659+00:00"
     }
   },
   "history": [
@@ -599,6 +614,14 @@
       "topic": "Pastry Baking",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T22:28:53.938761+00:00"
+    },
+    {
+      "drive_id": "1UYs1VxiMcFZ4_b_gUB3_eTaSmxixJN63",
+      "yt_id": "P4MjxEJ-QJo",
+      "title": "The ultimate holiday snack hack! #Shorts",
+      "topic": "Chocolate bark recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-06T12:38:43.211659+00:00"
     }
   ]
 }
