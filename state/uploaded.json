@@ -404,6 +404,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-06T12:38:43.211659+00:00"
+    },
+    "18jYHJWy3VxI0d3YFXfr1Mo-Zv85yKiug": {
+      "name": "SimplSnacks-Woman-Beef-Wellington-Bites-Reel-20sec.mp4",
+      "yt_id": "fFsLB3GKZd0",
+      "yt_url": "https://youtu.be/fFsLB3GKZd0",
+      "title": "The secret to the perfect pastry fold #Shorts",
+      "topic": "Pastry Baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#pastry"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-06T22:29:43.919145+00:00"
     }
   },
   "history": [
@@ -622,6 +637,14 @@
       "topic": "Chocolate bark recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-06T12:38:43.211659+00:00"
+    },
+    {
+      "drive_id": "18jYHJWy3VxI0d3YFXfr1Mo-Zv85yKiug",
+      "yt_id": "fFsLB3GKZd0",
+      "title": "The secret to the perfect pastry fold #Shorts",
+      "topic": "Pastry Baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-06T22:29:43.919145+00:00"
     }
   ]
 }
