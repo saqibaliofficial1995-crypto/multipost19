@@ -449,6 +449,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T04:38:47.402390+00:00"
+    },
+    "1l-go-lJlf5Pxzx_v7j3Nt5AlW_p8BRNf": {
+      "name": "SimplSnacks-Woman-Pumpkin-Cheesecake-Cookies-Reel-20sec.mp4",
+      "yt_id": "Vto-dhr8Cfw",
+      "yt_url": "https://youtu.be/Vto-dhr8Cfw",
+      "title": "The secret to the perfect cookie sandwich #Shorts",
+      "topic": "homemade cookie making",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T21:35:28.228244+00:00"
     }
   },
   "history": [
@@ -691,6 +706,14 @@
       "topic": "Tiramisu baking",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T04:38:47.402390+00:00"
+    },
+    {
+      "drive_id": "1l-go-lJlf5Pxzx_v7j3Nt5AlW_p8BRNf",
+      "yt_id": "Vto-dhr8Cfw",
+      "title": "The secret to the perfect cookie sandwich #Shorts",
+      "topic": "homemade cookie making",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T21:35:28.228244+00:00"
     }
   ]
 }
