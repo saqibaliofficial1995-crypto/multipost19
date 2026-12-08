@@ -434,6 +434,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-07T14:14:36.717794+00:00"
+    },
+    "1tmqCrbsLPl15iNpldTrW0NA5tHYI5lMe": {
+      "name": "SimplSnacks-Woman-Gingerbread-Tiramisu-Reel-20sec.mp4",
+      "yt_id": "CF6CUIOnguQ",
+      "yt_url": "https://youtu.be/CF6CUIOnguQ",
+      "title": "The secret to the perfect tiramisu layer #Shorts",
+      "topic": "Tiramisu baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#tiramisu",
+        "#baking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T04:38:47.402390+00:00"
     }
   },
   "history": [
@@ -668,6 +683,14 @@
       "topic": "Chocolate marshmallow treats",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-07T14:14:36.717794+00:00"
+    },
+    {
+      "drive_id": "1tmqCrbsLPl15iNpldTrW0NA5tHYI5lMe",
+      "yt_id": "CF6CUIOnguQ",
+      "title": "The secret to the perfect tiramisu layer #Shorts",
+      "topic": "Tiramisu baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T04:38:47.402390+00:00"
     }
   ]
 }
