@@ -464,6 +464,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T21:35:28.228244+00:00"
+    },
+    "19Pv7ClTemZQbv47fbPVIQVoBhmYF7O-S": {
+      "name": "SimplSnacks-Woman-Cranberry-Pistachio-Shortbread-Reel-20sec.mp4",
+      "yt_id": "x_niIR8sCCA",
+      "yt_url": "https://youtu.be/x_niIR8sCCA",
+      "title": "The perfect snap you have to see... #Shorts",
+      "topic": "Baking cookies",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-09T17:23:35.791197+00:00"
     }
   },
   "history": [
@@ -714,6 +729,14 @@
       "topic": "homemade cookie making",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T21:35:28.228244+00:00"
+    },
+    {
+      "drive_id": "19Pv7ClTemZQbv47fbPVIQVoBhmYF7O-S",
+      "yt_id": "x_niIR8sCCA",
+      "title": "The perfect snap you have to see... #Shorts",
+      "topic": "Baking cookies",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-09T17:23:35.791197+00:00"
     }
   ]
 }
