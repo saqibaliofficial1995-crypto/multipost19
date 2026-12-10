@@ -479,6 +479,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-09T17:23:35.791197+00:00"
+    },
+    "1HoPRd3-OunArwUO6sdz4tnWaNGw2SI0J": {
+      "name": "SimplSnacks-Woman-Cranberry-Brie-Pull-Apart-Reel-20sec.mp4",
+      "yt_id": "YPo8DvRTt5A",
+      "yt_url": "https://youtu.be/YPo8DvRTt5A",
+      "title": "The secret to the perfect stuffed bread! #Shorts",
+      "topic": "homemade bread",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#foodie"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-10T18:56:54.420380+00:00"
     }
   },
   "history": [
@@ -737,6 +752,14 @@
       "topic": "Baking cookies",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-09T17:23:35.791197+00:00"
+    },
+    {
+      "drive_id": "1HoPRd3-OunArwUO6sdz4tnWaNGw2SI0J",
+      "yt_id": "YPo8DvRTt5A",
+      "title": "The secret to the perfect stuffed bread! #Shorts",
+      "topic": "homemade bread",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-10T18:56:54.420380+00:00"
     }
   ]
 }
