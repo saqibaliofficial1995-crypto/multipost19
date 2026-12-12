@@ -509,6 +509,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-11T20:08:25.403425+00:00"
+    },
+    "1YD0by816c8eAB7KpLFreM5_bNZR4frNF": {
+      "name": "SimplSnacks-Woman-Peppermint-Hot-Cocoa-Cookies-Reel-20sec.mp4",
+      "yt_id": "lDFwlyjvdHk",
+      "yt_url": "https://youtu.be/lDFwlyjvdHk",
+      "title": "The secret to the perfect cookie top! #Shorts",
+      "topic": "Cookie Baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-12T18:57:19.552441+00:00"
     }
   },
   "history": [
@@ -783,6 +798,14 @@
       "topic": "Donut Snowman Dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-11T20:08:25.403425+00:00"
+    },
+    {
+      "drive_id": "1YD0by816c8eAB7KpLFreM5_bNZR4frNF",
+      "yt_id": "lDFwlyjvdHk",
+      "title": "The secret to the perfect cookie top! #Shorts",
+      "topic": "Cookie Baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-12T18:57:19.552441+00:00"
     }
   ]
 }
