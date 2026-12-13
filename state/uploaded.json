@@ -524,6 +524,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-12T18:57:19.552441+00:00"
+    },
+    "1F9NyWotVlEvqSXZ7B_TKkADDJ49ZdjOS": {
+      "name": "SimplSnacks-Woman-Smoked-Salmon-Cucumber-Bites-Reel-20sec.mp4",
+      "yt_id": "KplTiQ34tMs",
+      "yt_url": "https://youtu.be/KplTiQ34tMs",
+      "title": "The easiest 5-minute appetizer you need to try #Shorts",
+      "topic": "Cucumber appetizer",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#cooking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-13T18:29:41.841041+00:00"
     }
   },
   "history": [
@@ -806,6 +821,14 @@
       "topic": "Cookie Baking",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-12T18:57:19.552441+00:00"
+    },
+    {
+      "drive_id": "1F9NyWotVlEvqSXZ7B_TKkADDJ49ZdjOS",
+      "yt_id": "KplTiQ34tMs",
+      "title": "The easiest 5-minute appetizer you need to try #Shorts",
+      "topic": "Cucumber appetizer",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-13T18:29:41.841041+00:00"
     }
   ]
 }
