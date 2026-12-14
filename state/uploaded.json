@@ -539,6 +539,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-13T18:29:41.841041+00:00"
+    },
+    "1Ugk0NvsskPwFRVi77cZ1qFqciYr7hvl_": {
+      "name": "SimplSnacks-Woman-Italian-Rainbow-Cookies-Reel-20sec.mp4",
+      "yt_id": "rp6b9FfNOKk",
+      "yt_url": "https://youtu.be/rp6b9FfNOKk",
+      "title": "The secret inside this chocolate cake is wild! #Shorts",
+      "topic": "Layered cake reveal",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cake"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-14T20:02:35.055198+00:00"
     }
   },
   "history": [
@@ -829,6 +844,14 @@
       "topic": "Cucumber appetizer",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-13T18:29:41.841041+00:00"
+    },
+    {
+      "drive_id": "1Ugk0NvsskPwFRVi77cZ1qFqciYr7hvl_",
+      "yt_id": "rp6b9FfNOKk",
+      "title": "The secret inside this chocolate cake is wild! #Shorts",
+      "topic": "Layered cake reveal",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-14T20:02:35.055198+00:00"
     }
   ]
 }
