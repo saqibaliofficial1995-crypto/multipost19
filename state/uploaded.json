@@ -584,6 +584,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-16T14:53:55.102810+00:00"
+    },
+    "1F8wVw5hECmBrM7gOtBpdJsUMbip7W3NK": {
+      "name": "SimplSnacks-Woman-Czech-Kolaches-Reel-20sec.mp4",
+      "yt_id": "rufTLlAcYUY",
+      "yt_url": "https://youtu.be/rufTLlAcYUY",
+      "title": "The secret to the perfect crumble top! #Shorts",
+      "topic": "Baking dessert",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#dessert"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-16T22:47:38.076207+00:00"
     }
   },
   "history": [
@@ -898,6 +913,14 @@
       "topic": "Homemade cookie baking",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-16T14:53:55.102810+00:00"
+    },
+    {
+      "drive_id": "1F8wVw5hECmBrM7gOtBpdJsUMbip7W3NK",
+      "yt_id": "rufTLlAcYUY",
+      "title": "The secret to the perfect crumble top! #Shorts",
+      "topic": "Baking dessert",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-16T22:47:38.076207+00:00"
     }
   ]
 }
