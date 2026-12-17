@@ -599,6 +599,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-16T22:47:38.076207+00:00"
+    },
+    "1J0MWoJjZmaoJkSpyOzjNxc_MQGLPnMxj": {
+      "name": "SimplSnacks-Woman-Deviled-Eggs-Reel-20sec.mp4",
+      "yt_id": "RRaTrZ-eCto",
+      "yt_url": "https://youtu.be/RRaTrZ-eCto",
+      "title": "The secret to the perfect deviled egg #Shorts",
+      "topic": "Deviled egg preparation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#cooking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-17T10:34:37.577716+00:00"
     }
   },
   "history": [
@@ -921,6 +936,14 @@
       "topic": "Baking dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-16T22:47:38.076207+00:00"
+    },
+    {
+      "drive_id": "1J0MWoJjZmaoJkSpyOzjNxc_MQGLPnMxj",
+      "yt_id": "RRaTrZ-eCto",
+      "title": "The secret to the perfect deviled egg #Shorts",
+      "topic": "Deviled egg preparation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-17T10:34:37.577716+00:00"
     }
   ]
 }
