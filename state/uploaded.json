@@ -689,6 +689,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-19T15:12:16.229554+00:00"
+    },
+    "15cGQ6ljNNjKQCjJD0NREypb--GTOkO4b": {
+      "name": "SimplSnacks-Woman-Grinch-Cookies-Reel-20sec.mp4",
+      "yt_id": "EMIES1qEnAM",
+      "yt_url": "https://youtu.be/EMIES1qEnAM",
+      "title": "You won't believe what these cookies look like! #Shorts",
+      "topic": "Character Cookie Baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-19T19:19:55.846349+00:00"
     }
   },
   "history": [
@@ -1059,6 +1074,14 @@
       "topic": "homemade stuffed buns",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-19T15:12:16.229554+00:00"
+    },
+    {
+      "drive_id": "15cGQ6ljNNjKQCjJD0NREypb--GTOkO4b",
+      "yt_id": "EMIES1qEnAM",
+      "title": "You won't believe what these cookies look like! #Shorts",
+      "topic": "Character Cookie Baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-19T19:19:55.846349+00:00"
     }
   ]
 }
