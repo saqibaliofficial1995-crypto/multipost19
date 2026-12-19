@@ -659,6 +659,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-18T20:05:22.297072+00:00"
+    },
+    "1ZhzEcp7tfTBC-Wf5q675498rvcSDP3nf": {
+      "name": "SimplSnacks-Woman-Tanghulu-Reel-20sec.mp4",
+      "yt_id": "w30gT864MVs",
+      "yt_url": "https://youtu.be/w30gT864MVs",
+      "title": "The most satisfying fruit peel... #Shorts",
+      "topic": "fruit skewer",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#fruit",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-19T09:40:10.938386+00:00"
     }
   },
   "history": [
@@ -1013,6 +1028,14 @@
       "topic": "party appetizers",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-18T20:05:22.297072+00:00"
+    },
+    {
+      "drive_id": "1ZhzEcp7tfTBC-Wf5q675498rvcSDP3nf",
+      "yt_id": "w30gT864MVs",
+      "title": "The most satisfying fruit peel... #Shorts",
+      "topic": "fruit skewer",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-19T09:40:10.938386+00:00"
     }
   ]
 }
