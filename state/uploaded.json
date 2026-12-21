@@ -764,6 +764,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-21T11:13:23.362219+00:00"
+    },
+    "1BuQhUhBlWvvjDbIEdYwKuAAD91w-XtHI": {
+      "name": "SimplSnacks-Woman-Reindeer-Cheesecake-Bites-Reel-20sec.mp4",
+      "yt_id": "40IwwOpkFEc",
+      "yt_url": "https://youtu.be/40IwwOpkFEc",
+      "title": "These reindeer cupcakes are too cute to eat! #Shorts",
+      "topic": "cupcake decorating",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cupcakes",
+        "#baking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-21T22:45:59.133475+00:00"
     }
   },
   "history": [
@@ -1174,6 +1189,14 @@
       "topic": "Chocolate Pretzel Reindeer",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-21T11:13:23.362219+00:00"
+    },
+    {
+      "drive_id": "1BuQhUhBlWvvjDbIEdYwKuAAD91w-XtHI",
+      "yt_id": "40IwwOpkFEc",
+      "title": "These reindeer cupcakes are too cute to eat! #Shorts",
+      "topic": "cupcake decorating",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-21T22:45:59.133475+00:00"
     }
   ]
 }
