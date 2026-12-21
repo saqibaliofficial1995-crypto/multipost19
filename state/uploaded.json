@@ -749,6 +749,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-20T19:36:26.449619+00:00"
+    },
+    "12Wx_dCU-mNqP8-bqbCILo8wWdJmvGVhY": {
+      "name": "SimplSnacks-Woman-Reindeer-Pretzel-Rods-Reel-20sec.mp4",
+      "yt_id": "76MR_PgRYks",
+      "yt_url": "https://youtu.be/76MR_PgRYks",
+      "title": "You won't believe what these pretzels become! #Shorts",
+      "topic": "Chocolate Pretzel Reindeer",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#chocolatepretzels",
+        "#reindeertreats"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-21T11:13:23.362219+00:00"
     }
   },
   "history": [
@@ -1151,6 +1166,14 @@
       "topic": "No-bake dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-20T19:36:26.449619+00:00"
+    },
+    {
+      "drive_id": "12Wx_dCU-mNqP8-bqbCILo8wWdJmvGVhY",
+      "yt_id": "76MR_PgRYks",
+      "title": "You won't believe what these pretzels become! #Shorts",
+      "topic": "Chocolate Pretzel Reindeer",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-21T11:13:23.362219+00:00"
     }
   ]
 }
