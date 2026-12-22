@@ -794,6 +794,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-22T10:49:36.434805+00:00"
+    },
+    "1y0N-rU2fluz8ClGZ0Q4BcwT_Y5CHQ0sm": {
+      "name": "SimplSnacks-Woman-Marinated-Mozzarella-Reel-20sec.mp4",
+      "yt_id": "4NUh1EDBCaU",
+      "yt_url": "https://youtu.be/4NUh1EDBCaU",
+      "title": "The secret to the most delicious marinated olives #Shorts",
+      "topic": "Olive Marinade Recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#cooking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-22T21:03:03.319827+00:00"
     }
   },
   "history": [
@@ -1220,6 +1235,14 @@
       "topic": "S'mores dip recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-22T10:49:36.434805+00:00"
+    },
+    {
+      "drive_id": "1y0N-rU2fluz8ClGZ0Q4BcwT_Y5CHQ0sm",
+      "yt_id": "4NUh1EDBCaU",
+      "title": "The secret to the most delicious marinated olives #Shorts",
+      "topic": "Olive Marinade Recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-22T21:03:03.319827+00:00"
     }
   ]
 }
