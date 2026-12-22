@@ -779,6 +779,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-21T22:45:59.133475+00:00"
+    },
+    "1qwYfNNlcOHnkWtFm2Gb8ivBSALX6R-BA": {
+      "name": "SimplSnacks-Woman-Christmas-Smores-Dip-Reel-20sec.mp4",
+      "yt_id": "aFEesrIs7Mw",
+      "yt_url": "https://youtu.be/aFEesrIs7Mw",
+      "title": "The ultimate s'mores dip hack you need to try #Shorts",
+      "topic": "S'mores dip recipe",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#smores",
+        "#chocolate"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-22T10:49:36.434805+00:00"
     }
   },
   "history": [
@@ -1197,6 +1212,14 @@
       "topic": "cupcake decorating",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-21T22:45:59.133475+00:00"
+    },
+    {
+      "drive_id": "1qwYfNNlcOHnkWtFm2Gb8ivBSALX6R-BA",
+      "yt_id": "aFEesrIs7Mw",
+      "title": "The ultimate s'mores dip hack you need to try #Shorts",
+      "topic": "S'mores dip recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-22T10:49:36.434805+00:00"
     }
   ]
 }
