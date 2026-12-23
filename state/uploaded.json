@@ -809,6 +809,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-22T21:03:03.319827+00:00"
+    },
+    "1upJLESdVWqyuUT9rwNlyEs1mbi11LmUZ": {
+      "name": "SimplSnacks-Woman-Sugar-Cookie-Dip-Reel-20sec.mp4",
+      "yt_id": "G3k8aj9hknE",
+      "yt_url": "https://youtu.be/G3k8aj9hknE",
+      "title": "The most satisfying cookie dip ever! #Shorts",
+      "topic": "cookie dip baking",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-23T10:57:08.748713+00:00"
     }
   },
   "history": [
@@ -1243,6 +1258,14 @@
       "topic": "Olive Marinade Recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-22T21:03:03.319827+00:00"
+    },
+    {
+      "drive_id": "1upJLESdVWqyuUT9rwNlyEs1mbi11LmUZ",
+      "yt_id": "G3k8aj9hknE",
+      "title": "The most satisfying cookie dip ever! #Shorts",
+      "topic": "cookie dip baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-23T10:57:08.748713+00:00"
     }
   ]
 }
