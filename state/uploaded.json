@@ -839,6 +839,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-23T20:55:06.518097+00:00"
+    },
+    "1sqYalSm2gA8jvjgcGCkDte1fQW3yX72s": {
+      "name": "SimplSnacks-Woman-Christmas-Tree-Shrimp-Cocktail-Reel-20sec.mp4",
+      "yt_id": "bxKcLiLJmBc",
+      "yt_url": "https://youtu.be/bxKcLiLJmBc",
+      "title": "The most creative shrimp tower ever made! #Shorts",
+      "topic": "Shrimp tower recipe",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#foodart",
+        "#cooking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-24T11:14:40.217839+00:00"
     }
   },
   "history": [
@@ -1289,6 +1304,14 @@
       "topic": "grilled eel cooking",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-23T20:55:06.518097+00:00"
+    },
+    {
+      "drive_id": "1sqYalSm2gA8jvjgcGCkDte1fQW3yX72s",
+      "yt_id": "bxKcLiLJmBc",
+      "title": "The most creative shrimp tower ever made! #Shorts",
+      "topic": "Shrimp tower recipe",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-24T11:14:40.217839+00:00"
     }
   ]
 }
