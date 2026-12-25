@@ -869,6 +869,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-24T20:53:02.971709+00:00"
+    },
+    "1z5zPYVN1w0auW4CXXnMbcxU0aPsN0YRs": {
+      "name": "SimplSnacks-Woman-Christmas-Ritz-Crackers-Reel-20sec.mp4",
+      "yt_id": "_3lM8f78KPY",
+      "yt_url": "https://youtu.be/_3lM8f78KPY",
+      "title": "You won't believe this cookie transformation! #Shorts",
+      "topic": "reindeer cookie art",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#reindeercookies",
+        "#holidaybaking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-25T11:07:08.788040+00:00"
     }
   },
   "history": [
@@ -1335,6 +1350,14 @@
       "topic": "Beef appetizer",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-24T20:53:02.971709+00:00"
+    },
+    {
+      "drive_id": "1z5zPYVN1w0auW4CXXnMbcxU0aPsN0YRs",
+      "yt_id": "_3lM8f78KPY",
+      "title": "You won't believe this cookie transformation! #Shorts",
+      "topic": "reindeer cookie art",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-25T11:07:08.788040+00:00"
     }
   ]
 }
