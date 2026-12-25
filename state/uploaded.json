@@ -884,6 +884,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-25T11:07:08.788040+00:00"
+    },
+    "1_GknImPdDejjg50Qbou4Wu27leanvlgO": {
+      "name": "SimplSnacks-Woman-Ritz-Holiday-Bell-Reel-20sec.mp4",
+      "yt_id": "0-ssBlpeftU",
+      "yt_url": "https://youtu.be/0-ssBlpeftU",
+      "title": "You won't believe how these are made #Shorts",
+      "topic": "Creative appetizers",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#foodie",
+        "#snacktime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-25T20:53:34.566321+00:00"
     }
   },
   "history": [
@@ -1358,6 +1373,14 @@
       "topic": "reindeer cookie art",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-25T11:07:08.788040+00:00"
+    },
+    {
+      "drive_id": "1_GknImPdDejjg50Qbou4Wu27leanvlgO",
+      "yt_id": "0-ssBlpeftU",
+      "title": "You won't believe how these are made #Shorts",
+      "topic": "Creative appetizers",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-25T20:53:34.566321+00:00"
     }
   ]
 }
