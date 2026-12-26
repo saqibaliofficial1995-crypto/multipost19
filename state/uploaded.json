@@ -899,6 +899,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-25T20:53:34.566321+00:00"
+    },
+    "1SS_qmQv24DGLdwEc8ANkVGU5Czgworep": {
+      "name": "SimplSnacks-Woman-Crockpot-Peanut-Clusters-Reel-20sec.mp4",
+      "yt_id": "O6dMh1QaEWo",
+      "yt_url": "https://youtu.be/O6dMh1QaEWo",
+      "title": "The easiest chocolate treat you must try #Shorts",
+      "topic": "Chocolate peanut clusters",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#chocolate",
+        "#baking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-26T10:38:45.727062+00:00"
     }
   },
   "history": [
@@ -1381,6 +1396,14 @@
       "topic": "Creative appetizers",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-25T20:53:34.566321+00:00"
+    },
+    {
+      "drive_id": "1SS_qmQv24DGLdwEc8ANkVGU5Czgworep",
+      "yt_id": "O6dMh1QaEWo",
+      "title": "The easiest chocolate treat you must try #Shorts",
+      "topic": "Chocolate peanut clusters",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-26T10:38:45.727062+00:00"
     }
   ]
 }
