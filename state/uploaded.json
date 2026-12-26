@@ -914,6 +914,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-26T10:38:45.727062+00:00"
+    },
+    "10kwk6DuRo0gR-_ExdXOu3Mj7hFcoISU_": {
+      "name": "SimplSnacks-Woman-Chocolate-Crinkle-Cookies-Reel-20sec.mp4",
+      "yt_id": "slidO0Ks350",
+      "yt_url": "https://youtu.be/slidO0Ks350",
+      "title": "The secret to the perfect crackle cookie #Shorts",
+      "topic": "Chocolate Crackle Cookies",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-26T19:44:11.509639+00:00"
     }
   },
   "history": [
@@ -1404,6 +1419,14 @@
       "topic": "Chocolate peanut clusters",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-26T10:38:45.727062+00:00"
+    },
+    {
+      "drive_id": "10kwk6DuRo0gR-_ExdXOu3Mj7hFcoISU_",
+      "yt_id": "slidO0Ks350",
+      "title": "The secret to the perfect crackle cookie #Shorts",
+      "topic": "Chocolate Crackle Cookies",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-26T19:44:11.509639+00:00"
     }
   ]
 }
