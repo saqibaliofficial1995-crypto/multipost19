@@ -929,6 +929,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-26T19:44:11.509639+00:00"
+    },
+    "1PI0_v-FcIEzJELp5iPim0bXxP0uwzndj": {
+      "name": "SimplSnacks-Woman-Pecan-Tassies-Reel-20sec.mp4",
+      "yt_id": "s5wXk1JRGBg",
+      "yt_url": "https://youtu.be/s5wXk1JRGBg",
+      "title": "The secret to the perfect pecan tart #Shorts",
+      "topic": "Pecan tart baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#dessert"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-27T10:44:23.638637+00:00"
     }
   },
   "history": [
@@ -1427,6 +1442,14 @@
       "topic": "Chocolate Crackle Cookies",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-26T19:44:11.509639+00:00"
+    },
+    {
+      "drive_id": "1PI0_v-FcIEzJELp5iPim0bXxP0uwzndj",
+      "yt_id": "s5wXk1JRGBg",
+      "title": "The secret to the perfect pecan tart #Shorts",
+      "topic": "Pecan tart baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-27T10:44:23.638637+00:00"
     }
   ]
 }
