@@ -989,6 +989,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-29T00:19:21.709308+00:00"
+    },
+    "12vrdSlCnVFTH1l8xH69qbSxnCsgc6-YY": {
+      "name": "SimplSnacks-Woman-Peppermint-Crinkle-Cookies-Reel-20sec.mp4",
+      "yt_id": "4C7hZ-RGOlE",
+      "yt_url": "https://youtu.be/4C7hZ-RGOlE",
+      "title": "The secret to the perfect crinkle top! #Shorts",
+      "topic": "Baking crinkle cookies",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-29T11:42:12.747640+00:00"
     }
   },
   "history": [
@@ -1519,6 +1534,14 @@
       "topic": "Snack Mix Recipe",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-29T00:19:21.709308+00:00"
+    },
+    {
+      "drive_id": "12vrdSlCnVFTH1l8xH69qbSxnCsgc6-YY",
+      "yt_id": "4C7hZ-RGOlE",
+      "title": "The secret to the perfect crinkle top! #Shorts",
+      "topic": "Baking crinkle cookies",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-29T11:42:12.747640+00:00"
     }
   ]
 }
