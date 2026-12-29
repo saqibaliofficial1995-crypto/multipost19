@@ -1004,6 +1004,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-29T11:42:12.747640+00:00"
+    },
+    "160FnJdb30Hmv3_lT8D5C0A4wDPTXD8hy": {
+      "name": "SimplSnacks-Woman-Nutter-Butter-Truffles-Reel-20sec.mp4",
+      "yt_id": "n44Vw7r2OXY",
+      "yt_url": "https://youtu.be/n44Vw7r2OXY",
+      "title": "The secret to the perfect chocolate truffle #Shorts",
+      "topic": "Chocolate Truffle Making",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#chocolate",
+        "#baking"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-29T21:57:07.114199+00:00"
     }
   },
   "history": [
@@ -1542,6 +1557,14 @@
       "topic": "Baking crinkle cookies",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-29T11:42:12.747640+00:00"
+    },
+    {
+      "drive_id": "160FnJdb30Hmv3_lT8D5C0A4wDPTXD8hy",
+      "yt_id": "n44Vw7r2OXY",
+      "title": "The secret to the perfect chocolate truffle #Shorts",
+      "topic": "Chocolate Truffle Making",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-29T21:57:07.114199+00:00"
     }
   ]
 }
