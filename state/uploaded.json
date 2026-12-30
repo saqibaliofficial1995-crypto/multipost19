@@ -1019,6 +1019,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-29T21:57:07.114199+00:00"
+    },
+    "1FpfX8QR2h1I3TJ_fVtUOmoYkJ8avUXPw": {
+      "name": "SimplSnacks-Woman-Spritz-Cookies-Reel-20sec.mp4",
+      "yt_id": "P3-eP9WrikI",
+      "yt_url": "https://youtu.be/P3-eP9WrikI",
+      "title": "The most satisfying cookie piping ever! #Shorts",
+      "topic": "cookie baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-30T11:17:36.218999+00:00"
     }
   },
   "history": [
@@ -1565,6 +1580,14 @@
       "topic": "Chocolate Truffle Making",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-29T21:57:07.114199+00:00"
+    },
+    {
+      "drive_id": "1FpfX8QR2h1I3TJ_fVtUOmoYkJ8avUXPw",
+      "yt_id": "P3-eP9WrikI",
+      "title": "The most satisfying cookie piping ever! #Shorts",
+      "topic": "cookie baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-30T11:17:36.218999+00:00"
     }
   ]
 }
