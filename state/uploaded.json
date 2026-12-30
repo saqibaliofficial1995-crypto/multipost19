@@ -1034,6 +1034,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-30T11:17:36.218999+00:00"
+    },
+    "1FuyFUQqnmqDLrrMd8QoP0nYR3jSBLakm": {
+      "name": "SimplSnacks-Woman-Cinnamon-Sugar-Almonds-Reel-20sec.mp4",
+      "yt_id": "lnfxedtkzdk",
+      "yt_url": "https://youtu.be/lnfxedtkzdk",
+      "title": "The most satisfying snack packaging... #Shorts",
+      "topic": "Snack packaging",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#cooking",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-30T21:41:10.977697+00:00"
     }
   },
   "history": [
@@ -1588,6 +1603,14 @@
       "topic": "cookie baking",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-30T11:17:36.218999+00:00"
+    },
+    {
+      "drive_id": "1FuyFUQqnmqDLrrMd8QoP0nYR3jSBLakm",
+      "yt_id": "lnfxedtkzdk",
+      "title": "The most satisfying snack packaging... #Shorts",
+      "topic": "Snack packaging",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-30T21:41:10.977697+00:00"
     }
   ]
 }
