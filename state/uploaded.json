@@ -1049,6 +1049,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-30T21:41:10.977697+00:00"
+    },
+    "1B9NA1MMmfNx79xNDgkPlhjNj2GQuaG-2": {
+      "name": "SimplSnacks-Woman-Frosted-Sugar-Cookie-Bars-Reel-20sec.mp4",
+      "yt_id": "WT7W_oUs8Ho",
+      "yt_url": "https://youtu.be/WT7W_oUs8Ho",
+      "title": "The most satisfying baking process ever! #Shorts",
+      "topic": "Baking dessert",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#satisfying"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-31T11:36:21.123198+00:00"
     }
   },
   "history": [
@@ -1611,6 +1626,14 @@
       "topic": "Snack packaging",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-30T21:41:10.977697+00:00"
+    },
+    {
+      "drive_id": "1B9NA1MMmfNx79xNDgkPlhjNj2GQuaG-2",
+      "yt_id": "WT7W_oUs8Ho",
+      "title": "The most satisfying baking process ever! #Shorts",
+      "topic": "Baking dessert",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-31T11:36:21.123198+00:00"
     }
   ]
 }
