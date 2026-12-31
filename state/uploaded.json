@@ -1064,6 +1064,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-31T11:36:21.123198+00:00"
+    },
+    "1jozXyjXZDc8_rwj0ooA3z8m6Y6FkyL0P": {
+      "name": "SimplSnacks-Woman-Andes-Mint-Cookies-Reel-20sec.mp4",
+      "yt_id": "F_FesFBmTZk",
+      "yt_url": "https://youtu.be/F_FesFBmTZk",
+      "title": "The secret to the perfect chocolate cookie! #Shorts",
+      "topic": "Chocolate Mint Cookies",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#chocolatecookies"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-31T21:33:38.955949+00:00"
     }
   },
   "history": [
@@ -1634,6 +1649,14 @@
       "topic": "Baking dessert",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-31T11:36:21.123198+00:00"
+    },
+    {
+      "drive_id": "1jozXyjXZDc8_rwj0ooA3z8m6Y6FkyL0P",
+      "yt_id": "F_FesFBmTZk",
+      "title": "The secret to the perfect chocolate cookie! #Shorts",
+      "topic": "Chocolate Mint Cookies",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-31T21:33:38.955949+00:00"
     }
   ]
 }
