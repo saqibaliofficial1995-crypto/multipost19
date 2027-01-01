@@ -1079,6 +1079,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-31T21:33:38.955949+00:00"
+    },
+    "1lcRAu8o1UGFWqaOJLJF88xp6dUpjYjdU": {
+      "name": "SimplSnacks-Woman-Snickerdoodle-Blondies-Reel-20sec.mp4",
+      "yt_id": "SdedkxvXDqY",
+      "yt_url": "https://youtu.be/SdedkxvXDqY",
+      "title": "The secret to the perfect fluffy cake! #Shorts",
+      "topic": "Home Baking",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#baking",
+        "#cake"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2027-01-01T11:52:13.363230+00:00"
     }
   },
   "history": [
@@ -1657,6 +1672,14 @@
       "topic": "Chocolate Mint Cookies",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-31T21:33:38.955949+00:00"
+    },
+    {
+      "drive_id": "1lcRAu8o1UGFWqaOJLJF88xp6dUpjYjdU",
+      "yt_id": "SdedkxvXDqY",
+      "title": "The secret to the perfect fluffy cake! #Shorts",
+      "topic": "Home Baking",
+      "drive_removal": "unlinked",
+      "timestamp": "2027-01-01T11:52:13.363230+00:00"
     }
   ]
 }
